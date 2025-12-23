@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Yash%20Yelave&fontSize=80&fontAlignY=35&desc=AI/ML%20Engineer%20%7C%20Founder%20@%20UrbanFlow%20AI&descAlignY=55&descSize=20&animation=fadeIn" alt="Yash Yelave Banner" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Yash%20Yelave&fontSize=80&fontAlignY=35&desc=AI%2FML%20Engineer%20%7C%20Founder%20%40%20UrbanFlow%20AI&descAlignY=55&descSize=20&animation=fadeIn" alt="Yash Yelave Banner" width="100%"/>
 </div>
 
 <h1 align="center">
@@ -15,18 +15,27 @@
   <a href="mailto:vashvelave18@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
+  <a href="https://github.com/Yash-Yelave">
+    <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </p>
+
+<div align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=Yash-Yelave&theme=flat&no-frame=true&column=7&margin-w=15&margin-h=15" alt="Yash's Trophies" />
+  </a>
+</div>
 
 <br />
 
 ### 👨‍💻 About Me
 
-[cite_start]I am an **AI/ML Engineer** and **Entrepreneur** based in **Shirpur, Maharashtra**[cite: 10]. I combine advanced machine learning with full-stack development to build real-world solutions.
+I am an **AI/ML Engineer** and **Entrepreneur** based in **Shirpur, Maharashtra**. I combine advanced machine learning with full-stack development to build real-world solutions.
 
 - 🔭 **Currently working on:** Scaling **UrbanFlow AI**, a Smart Traffic Signal Optimization System using RL & Computer Vision.
 - 🚀 **Startup Status:** Co-Founder & CEO (Selected for Junicorn Summit Dubai 🇦🇪).
 - 🏥 **Recent Deployment:** Created **CuraConnect**, a serverless patient management system currently active at Sudeep Clinic.
-- [cite_start]🎨 **Background:** Former Graphics Designer Intern, bringing UI/UX principles to engineering.
+- 🎨 **Background:** Former Graphics Designer Intern, bringing UI/UX principles to engineering.
 
 ---
 
@@ -48,13 +57,13 @@
 
 ### 🏆 Featured Projects
 
-#### 🚦 **[UrbanFlow AI - Traffic Management System](https://github.com/Yash-Yelave/Your-Repo-Link)**
+#### 🚦 **[UrbanFlow AI - Traffic Management System](https://github.com/Yash-Yelave/UrbanFlow-AI)**
 *Founder & Lead Developer*
 > A smart traffic signal optimization system utilizing **ESP32-CAM**, **YOLOv8**, and **Reinforcement Learning (DQN)** to reduce congestion in real-time.
 * **Tech:** Python, Flask, OpenCV, PyTorch, SQLite.
 * **Features:** Live video analytics, accident detection, and dynamic signal timing.
 
-#### 🏥 **[CuraConnect - Serverless Clinic Manager](https://github.com/Yash-Yelave/Your-Repo-Link)**
+#### 🏥 **[CuraConnect - Serverless Clinic Manager](https://github.com/Yash-Yelave/CuraConnect)**
 *Full Stack Developer*
 > A deployed patient registration system handling daily token generation for Sudeep Clinic. Built entirely on Google Apps Script (Serverless).
 * **Tech:** Google Sheets (DB), Tailwind CSS, JavaScript.
@@ -66,7 +75,7 @@
 
 ---
 
-### 📈 GitHub Stats
+### 📈 Contribution Stats
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Yash-Yelave&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" height="180" alt="Yash's Stats" />
@@ -76,11 +85,5 @@
 <br />
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Yash-Yelave&theme=tokyonight&hide_border=true" alt="Yash's Streak" />
-</div>
-
----
-
-<div align="center">
-  [cite_start]<p><i>"Translating core brand values into scalable design guidelines."</i> </p>
+  <p><i>"Translating core brand values into scalable design guidelines."</i></p>
 </div>
