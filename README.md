@@ -20,12 +20,6 @@
   </a>
 </p>
 
-<div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=Yash-Yelave&theme=flat&no-frame=true&column=7&margin-w=15&margin-h=15" alt="Yash's Trophies" />
-  </a>
-</div>
-
 <br />
 
 ### 👨‍💻 About Me
