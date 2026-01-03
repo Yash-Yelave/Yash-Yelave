@@ -9,10 +9,10 @@
 </h1>
 
 <p align="center">
-  <a href="https://linkedin.com/in/vashyelave">
+  <a href="https://linkedin.com/in/yashyelave">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:vashvelave18@gmail.com">
+  <a href="mailto:yashyelave18@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://github.com/Yash-Yelave">
