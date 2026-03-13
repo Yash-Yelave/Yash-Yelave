@@ -156,16 +156,6 @@ class YashYelave:
 
 ---
 
-## 🏅 GitHub Trophies
-
-<div align="center">
-
-[![Trophy](https://github-profile-trophy.vercel.app/?username=Yash-Yelave&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=5)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
----
-
 ## 🌐 Skill Radar
 
 ```
