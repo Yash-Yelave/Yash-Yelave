@@ -20,7 +20,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Yash%20Yelave-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yash-yelave)
 [![Gmail](https://img.shields.io/badge/Gmail-yashyelave18%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yashyelave18@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Yash--Yelave-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yash-Yelave)
-[![Instagram](https://img.shields.io/badge/Instagram-yash.creation_log-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/yashyelave1/)
+[![Instagram](https://img.shields.io/badge/Instagram-yash.creation_log-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/yash.creation_log/)
 
 <!-- Profile Views Counter -->
 ![Profile Views](https://komarev.com/ghpvc/?username=Yash-Yelave&color=58a6ff&style=for-the-badge&label=PROFILE+VIEWS)
